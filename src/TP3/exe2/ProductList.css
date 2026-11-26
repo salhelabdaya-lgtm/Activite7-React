@@ -1,0 +1,10 @@
+table{
+    width: 60%;
+    margin: auto;
+    background-color: aqua;
+    border-collapse: collapse;
+}
+th{
+    text-align: center;
+    padding: 5px;
+}

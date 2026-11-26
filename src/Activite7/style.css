@@ -1,0 +1,21 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.list-group {
+    max-width: 650px;
+}
+
+.list-group-item {
+    padding: 18px;
+    font-size: 16px;
+}
+
+.btn {
+    min-width: 35px;
+}

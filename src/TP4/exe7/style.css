@@ -1,0 +1,44 @@
+
+.app {
+    background-color: #ffcc99;
+    padding: 25px;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.etudiants {
+    background-color: #add8e6;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.liste {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.etudiant {
+    background-color: #e6f4ff;
+    width: 230px;
+    padding: 15px;
+    border: 1px solid #7aaed0;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #aaa;
+    text-align: left;
+}
+
+.etudiant button {
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.etudiant button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}

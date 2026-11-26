@@ -1,0 +1,122 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+}
+
+.app {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.header {
+  background-color: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.chercher {
+  background-color: #dbeafe;
+  padding: 20px;
+  margin-top: 15px;
+  text-align: center;
+}
+
+select,
+input {
+  padding: 10px;
+  margin: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.formulaire {
+  background-color: #dcfce7;
+  padding: 20px;
+  margin-top: 15px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.formulaire form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formulaire input,
+.formulaire select {
+  width: 100%;
+  margin: 0;
+}
+
+button {
+  padding: 12px;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #15803d;
+}
+
+.resultats {
+  background-color: #fff7ed;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #334155;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #e2e8f0;
+}
+
+tbody tr:hover {
+  background-color: #bfdbfe;
+}
+
+.message {
+  text-align: center;
+  color: #dc2626;
+  font-weight: bold;
+  padding: 20px;
+}
+
+.footer {
+  background-color: #f3e8ff;
+  padding: 20px;
+  margin-top: 15px;
+  text-align: center;
+  border-radius: 8px;
+}
